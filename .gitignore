@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.pyc
+
+# Notebooks metadata
+**/.ipynb_checkpoints/
+
+# Large local data (kept out of git)
+VDBMS/Data_utils/data/
+VDBMS/examples/indices/
+VDBMS/TP/datasubset100k/
+
+# Editors
+.vscode/

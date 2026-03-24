@@ -1,0 +1,8 @@
+==========================================================================
+                     What to do in the report
+===========================================================================
+* comment your code
+* are there alternative(instant spark library| spark code not python code)
+* time of compilation of ur code and alternative code
+* explore the persistance of the rdds
+* be aware of the optimization of the code
